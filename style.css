@@ -5522,3 +5522,29 @@ body[data-page="controlled-environment"] .detail-theme-hero h1{
 .footer-inner .site-privacy-link:hover, .detail-footer-inner .site-privacy-link:hover {
   color: var(--red);
 }
+
+
+/* v10.84 — latest Frontiers research banner; readable at desktop and mobile widths */
+#publications .pub-latest-banner{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;
+  align-items:center;margin:32px 0 18px;padding:28px 30px;
+  border:1px solid rgba(255,255,255,.12);border-radius:24px;
+  background:linear-gradient(116deg,#0c2033,#16364c);color:#f8fbff;
+  box-shadow:0 16px 38px rgba(12,31,52,.12);
+  text-decoration:none;
+}
+#publications .pub-latest-banner:hover{box-shadow:0 23px 48px rgba(12,31,52,.18);transform:translateY(-2px)}
+#publications .pub-latest-body{min-width:0}
+#publications .pub-latest-eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:9px;color:#ff99ad;font-size:.67rem;font-weight:800;letter-spacing:.09em}
+#publications .pub-latest-dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#ff718c}
+#publications .pub-latest-role{color:#b1c6d6;border:1px solid rgba(177,198,214,.3);border-radius:100px;padding:3px 9px;font-size:.56rem}
+#publications .pub-latest-banner h3{font-size:clamp(1.17rem,2vw,1.53rem);line-height:1.37;letter-spacing:-.022em;margin:14px 0 10px;color:#fff}
+#publications .pub-latest-banner p{font-size:.84rem;line-height:1.75;color:#d0dce5;margin:0 0 12px}
+#publications .pub-latest-source{font-size:.68rem;line-height:1.55;color:#a9bfce}
+#publications .pub-latest-open{display:inline-flex;justify-content:center;align-items:center;white-space:nowrap;padding:12px 16px;border:1px solid rgba(255,255,255,.22);border-radius:999px;font-size:.7rem;font-weight:700;color:#fff;align-self:center}
+@media(max-width:760px){
+ #publications .pub-latest-banner{grid-template-columns:1fr;gap:15px;margin:18px 0;padding:20px 18px;border-radius:20px}
+ #publications .pub-latest-banner h3{font-size:1.12rem}
+ #publications .pub-latest-banner p{font-size:.78rem}
+ #publications .pub-latest-open{justify-self:start}
+}

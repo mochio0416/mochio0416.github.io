@@ -82,7 +82,7 @@ function renderPublicationToggle() {
   const isJa = document.documentElement.lang !== 'en';
   pubMobileToggle.textContent = expanded
     ? (isJa ? '業績リストを閉じる' : 'Collapse publication list')
-    : (isJa ? '全18件の業績を見る' : 'Show all 18 publications');
+    : (isJa ? '全19件の業績を見る' : 'Show all 19 publications');
 }
 
 function selectPublicationCategory(category) {
