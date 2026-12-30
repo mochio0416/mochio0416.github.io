@@ -5514,3 +5514,11 @@ body[data-page="controlled-environment"] .detail-theme-hero h1{
 }
 /* Hide any repeated Japanese-name span left by mixed revision deployments. */
 .site-header .brand-copy > .brand-name-ja ~ .brand-name-ja{display:none!important;}
+
+/* v10.83 — GA4 privacy notice link. Keep the existing layout. */
+.footer-inner .site-privacy-link, .detail-footer-inner .site-privacy-link {
+  color: inherit; text-decoration: underline; text-underline-offset: 3px;
+}
+.footer-inner .site-privacy-link:hover, .detail-footer-inner .site-privacy-link:hover {
+  color: var(--red);
+}
